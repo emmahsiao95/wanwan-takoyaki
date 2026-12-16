@@ -1,0 +1,6 @@
+{
+  "name": "丸丸大排檔：客製化章魚燒",
+  "description": "台灣夜市鹹水雞式客製化章魚燒互動遊戲：挑選內餡、掌控鐵板翻面火候、淋上特調醬汁，挑戰最高夜市營收。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
